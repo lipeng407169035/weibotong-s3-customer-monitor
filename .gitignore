@@ -1,0 +1,29 @@
+# Python & Virtualenvs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.sqlite*
+
+# Node & Frontend build outputs
+node_modules/
+dist/
+.vite/
+
+# Local secrets & runtime configs (keep .env.example and samples/test_keys.json)
+.env
+backend/.env
+.firebaserc
+
+# Cloud Run temporary preview staging & backups
+deploy/cloudrun-preview/
+deploy/backups/
+vendor/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

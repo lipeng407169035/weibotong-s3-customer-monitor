@@ -1,0 +1,38 @@
+{
+  "_notice": "以下全部为本地联调自定义测试 Key（仅用于连接 scripts/mock_external_gateway.py 本地模拟网关，上线时请替换为各供应商正式密钥）",
+  "crm": {
+    "base_url": "http://127.0.0.1:8099",
+    "bearer_token": "WBT_CRM_TEST_TOKEN_20270101"
+  },
+  "tender_jianyu": {
+    "provider": "jianyu",
+    "base_url": "http://127.0.0.1:8099/jianyu",
+    "api_key": "JY_TEST_APPCODE_88992027"
+  },
+  "tender_qianlima": {
+    "provider": "qianlima",
+    "base_url": "http://127.0.0.1:8099/qianlima",
+    "api_key": "QLM_TEST_KEY_77662027"
+  },
+  "qichacha": {
+    "base_url": "http://127.0.0.1:8099",
+    "app_key": "QCC_TEST_APPKEY_2027",
+    "secret_key": "QCC_TEST_SECRET_99887766"
+  },
+  "eip": {
+    "base_url": "http://127.0.0.1:8099",
+    "bearer_token": "WBT_EIP_TEST_TOKEN_20270101"
+  },
+  "deepseek": {
+    "base_url": "https://api.deepseek.com/v1",
+    "api_key": "",
+    "note": "未填正式 DeepSeek Key 时自动走内网脱敏+离线引擎；填入真实 sk-xxx 后自动直连 DeepSeek 官方 API"
+  },
+  "wecom": {
+    "dry_run": true,
+    "corp_id": "ww_test_weibotong_corp",
+    "agent_id": "1000008",
+    "secret": "WECOM_TEST_SECRET_DRYRUN",
+    "maintainer_userids": "ops_admin"
+  }
+}

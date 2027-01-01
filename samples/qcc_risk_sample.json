@@ -1,0 +1,174 @@
+{
+  "广州宏业音视频科技有限公司": {
+    "Status": "200",
+    "Message": "查询成功",
+    "Result": {
+      "Name": "广州宏业音视频科技有限公司",
+      "CreditCode": "91440101MA59K82X1P",
+      "OperName": "张伟东",
+      "Status": "存续（风险预警）",
+      "RegistCapi": "1000万元人民币",
+      "CrmReportedCount": 94,
+      "CrmWonCount": 2,
+      "BidWins": [
+        {
+          "date": "2026-12-14",
+          "project": "某传媒工作室存储升级采购",
+          "brand_hint": "群晖 Synology",
+          "amount": 86000
+        }
+      ],
+      "ShiXinItems": [
+        {
+          "Id": "QCC-SX-GZHY-001",
+          "Liandate": "2026-12-26",
+          "Anno": "(2026)粤0106执8842号",
+          "Yiwu": "广州市天河区人民法院立案执行（执行标的 142.8 万元），存在严重回款及履约违约风险。"
+        }
+      ],
+      "ZhiXingItems": [],
+      "ExceptionCheck": [],
+      "TaxOweItems": [
+        {
+          "Id": "QCC-TAX-GZHY-002",
+          "PublishDate": "2026-12-18",
+          "Title": "税务局发布增值税欠税公告（余额 28.4 万元）",
+          "Detail": "国家税务总局广州市税务局公示欠税记录，建议严控账期、要求全款提货。"
+        }
+      ],
+      "ChangeRecords": [
+        {
+          "Id": "QCC-CHG-GZHY-003",
+          "ChangeDate": "2026-12-07",
+          "ProjectName": "法定代表人及执行董事发生变更",
+          "AfterContent": "原法定代表人退出，变更后需重新核实签约授权书与实控人背景。"
+        }
+      ]
+    }
+  },
+  "山东瑞达教育装备有限公司": {
+    "Status": "200",
+    "Message": "查询成功",
+    "Result": {
+      "Name": "山东瑞达教育装备有限公司",
+      "CreditCode": "91370100MA3C9P442L",
+      "OperName": "王建国",
+      "Status": "存续",
+      "RegistCapi": "2000万元人民币",
+      "CrmReportedCount": 70,
+      "CrmWonCount": 3,
+      "BidWins": [
+        {
+          "date": "2026-12-22",
+          "project": "某职校电子阅览室设备采购",
+          "brand_hint": "绿联 / 国产组装",
+          "amount": 115000
+        }
+      ],
+      "ShiXinItems": [],
+      "ZhiXingItems": [
+        {
+          "Id": "QCC-JUD-SDRD-001",
+          "CaseCreateTime": "2026-12-21",
+          "Title": "买卖合同纠纷开庭公告（被告）",
+          "Detail": "与上游硬件分销商存在货款结算纠纷，涉案金额 45 万元。"
+        }
+      ],
+      "ExceptionCheck": [
+        {
+          "Id": "QCC-EXC-SDRD-002",
+          "AddDate": "2026-12-02",
+          "AddReason": "通过登记的住所无法联系（已移入经营异常名录）",
+          "DecisionOffice": "济南市市场监督管理局列入经营异常名录，请核实办公地址及开票资质。"
+        }
+      ],
+      "TaxOweItems": [],
+      "ChangeRecords": []
+    }
+  },
+  "上海恒通信息系统集成有限公司": {
+    "Status": "200",
+    "Message": "查询成功",
+    "Result": {
+      "Name": "上海恒通信息系统集成有限公司",
+      "CreditCode": "91310115789521403G",
+      "OperName": "李志明",
+      "Status": "存续",
+      "RegistCapi": "5000万元人民币",
+      "CrmReportedCount": 48,
+      "CrmWonCount": 19,
+      "BidWins": [
+        {
+          "date": "2026-12-23",
+          "project": "上海某高校科研计算节点扩容",
+          "brand_hint": "QNAP 威联通",
+          "amount": 268000
+        }
+      ],
+      "ShiXinItems": [],
+      "ZhiXingItems": [],
+      "ExceptionCheck": [],
+      "TaxOweItems": [],
+      "ChangeRecords": []
+    }
+  },
+  "江苏智联医疗科技股份有限公司": {
+    "Status": "200",
+    "Message": "查询成功",
+    "Result": {
+      "Name": "江苏智联医疗科技股份有限公司",
+      "CreditCode": "91320500695412088K",
+      "OperName": "赵敏华",
+      "Status": "存续",
+      "RegistCapi": "3500万元人民币",
+      "CrmReportedCount": 32,
+      "CrmWonCount": 14,
+      "BidWins": [
+        {
+          "date": "2026-12-12",
+          "project": "苏南某三甲医院影像备份存储",
+          "brand_hint": "QNAP 威联通",
+          "amount": 390000
+        }
+      ],
+      "ShiXinItems": [],
+      "ZhiXingItems": [],
+      "ExceptionCheck": [],
+      "TaxOweItems": [],
+      "ChangeRecords": []
+    }
+  },
+  "北京华信数码科技有限公司": {
+    "Status": "200",
+    "Message": "查询成功",
+    "Result": {
+      "Name": "北京华信数码科技有限公司",
+      "CreditCode": "91110108551398421B",
+      "OperName": "孙立军",
+      "Status": "存续",
+      "RegistCapi": "8000万元人民币",
+      "CrmReportedCount": 26,
+      "CrmWonCount": 9,
+      "BidWins": [
+        {
+          "date": "2026-12-20",
+          "project": "某政务云数据容灾改造",
+          "brand_hint": "华为 OceanStor",
+          "amount": 1280000
+        }
+      ],
+      "ShiXinItems": [],
+      "ZhiXingItems": [],
+      "ExceptionCheck": [],
+      "TaxOweItems": [],
+      "ChangeRecords": [
+        {
+          "Id": "QCC-CHG-BJHX-001",
+          "ChangeDate": "2026-12-13",
+          "ProjectName": "监事及部分高级管理人员备案变更",
+          "AfterContent": "常规高管调整，无负面司法与失信记录。"
+        }
+      ]
+    }
+  }
+}

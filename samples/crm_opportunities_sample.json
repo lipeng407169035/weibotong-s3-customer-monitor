@@ -1,0 +1,346 @@
+{
+  "code": 0,
+  "message": "ok",
+  "synced_at": "2027-01-01T08:00:00+08:00",
+  "data": [
+    {
+      "project_id": "CRM-2026-S3-001",
+      "project_name": "华东某重点高校超算与科研影像共享存储项目",
+      "stage": "S3",
+      "customer_name": "华东示范大学",
+      "reseller_name": "上海恒通信息系统集成有限公司",
+      "product_model": "TVS-h1288X-W1250-16G-CN",
+      "estimated_amount": 185000.0,
+      "industry": "教育",
+      "province": "上海",
+      "city": "上海市",
+      "owner_id": "SALES_EAST_01",
+      "owner_name": "林明",
+      "owner_email": "linming@weibotong.cn",
+      "owner_wecom_id": "linming_wx",
+      "department_code": "EAST",
+      "entered_stage_at": "2026-12-06",
+      "expected_close_date": "2027-01-20",
+      "last_followup_at": "2026-12-20T14:30:00",
+      "followups": [
+        {
+          "id": "FU-001-3",
+          "author_name": "林明",
+          "recorded_at": "2026-12-20T14:30:00",
+          "content": "课题组老师认可 ZFS 快照与万兆并发方案，反馈目前在等设备处走采购审批，尚未听说挂网计划。",
+          "is_system_event": false
+        },
+        {
+          "id": "FU-001-2",
+          "author_name": "林明",
+          "recorded_at": "2026-12-12T10:15:00",
+          "content": "配合 FAE 完成 12 盘位实测，硬盘近期涨价约 90%，客户要求重新核算含 16TB 酷狼 Pro 整机预算。",
+          "is_system_event": false
+        },
+        {
+          "id": "FU-001-1",
+          "author_name": "林明",
+          "recorded_at": "2026-12-06T16:40:00",
+          "content": "商机推进至 S3 项目孵化，群晖因 M.2 锁盘政策被课题组排除。",
+          "is_system_event": false
+        }
+      ]
+    },
+    {
+      "project_id": "CRM-2026-S3-002",
+      "project_name": "苏南某三甲/四院医学影像冷归档备份一体机项目",
+      "stage": "S3",
+      "customer_name": "苏南市第四人民医院",
+      "reseller_name": "江苏智联医疗科技股份有限公司",
+      "product_model": "TS-h3087XU-RP-E2378-32G-CN",
+      "estimated_amount": 460000.0,
+      "industry": "医疗",
+      "province": "江苏",
+      "city": "苏州市",
+      "owner_id": "SALES_EAST_01",
+      "owner_name": "林明",
+      "owner_email": "linming@weibotong.cn",
+      "owner_wecom_id": "linming_wx",
+      "department_code": "EAST",
+      "entered_stage_at": "2026-12-13",
+      "expected_close_date": "2027-01-12",
+      "last_followup_at": "2026-12-29T11:20:00",
+      "followups": [
+        {
+          "id": "FU-002-2",
+          "author_name": "林明",
+          "recorded_at": "2026-12-29T11:20:00",
+          "content": "信息科已定稿双机热备参数，预计本周挂公开招标，代理商正在整理投标资质文件。",
+          "is_system_event": false
+        },
+        {
+          "id": "FU-002-1",
+          "author_name": "林明",
+          "recorded_at": "2026-12-17T09:50:00",
+          "content": "与医院信息科及代理商现场交流 PACS 影像分级存储需求，客户关注防勒索不可变快照。",
+          "is_system_event": false
+        }
+      ]
+    },
+    {
+      "project_id": "CRM-2026-S3-003",
+      "project_name": "华北省应急管理政务档案容灾存储扩容项目",
+      "stage": "S3",
+      "customer_name": "华北省应急管理信息中心",
+      "reseller_name": "北京华信数码科技有限公司",
+      "product_model": "ES2486dc-2142IT-128G-CN",
+      "estimated_amount": 720000.0,
+      "industry": "政府",
+      "province": "北京",
+      "city": "北京市",
+      "owner_id": "SALES_NORTH_01",
+      "owner_name": "周锐",
+      "owner_email": "zhourui@weibotong.cn",
+      "owner_wecom_id": "zhourui_wx",
+      "department_code": "NORTH",
+      "entered_stage_at": "2026-11-28",
+      "expected_close_date": "2027-01-26",
+      "last_followup_at": "2026-12-24T15:00:00",
+      "followups": [
+        {
+          "id": "FU-003-2",
+          "author_name": "周锐",
+          "recorded_at": "2026-12-24T15:00:00",
+          "content": "双控方案技术交流顺利，客户内部正在讨论是否纳入年度信创国产化替代清单，待进一步确认。",
+          "is_system_event": false
+        },
+        {
+          "id": "FU-003-1",
+          "author_name": "周锐",
+          "recorded_at": "2026-12-04T10:00:00",
+          "content": "提交 ES2486dc 双控配置清单与预算书，总包商反馈竞争对手华为存储也在接触。",
+          "is_system_event": false
+        }
+      ]
+    },
+    {
+      "project_id": "CRM-2026-S3-004",
+      "project_name": "济南科技职业学院实训室机架存储项目",
+      "stage": "S3",
+      "customer_name": "济南科技职业学院",
+      "reseller_name": "山东瑞达教育装备有限公司",
+      "product_model": "TS-1273AU-RP-8G-CN",
+      "estimated_amount": 148000.0,
+      "industry": "教育",
+      "province": "山东",
+      "city": "济南市",
+      "owner_id": "SALES_NORTH_01",
+      "owner_name": "周锐",
+      "owner_email": "zhourui@weibotong.cn",
+      "owner_wecom_id": "zhourui_wx",
+      "department_code": "NORTH",
+      "entered_stage_at": "2026-11-21",
+      "expected_close_date": null,
+      "last_followup_at": "2026-12-11T16:10:00",
+      "followups": [
+        {
+          "id": "FU-004-2",
+          "author_name": "周锐",
+          "recorded_at": "2026-12-11T16:10:00",
+          "content": "实训室方案基本认可，代理商称在等财政拨款下达后再走校内采购流程。",
+          "is_system_event": false
+        }
+      ]
+    },
+    {
+      "project_id": "CRM-2026-S3-005",
+      "project_name": "济南科技职业学院二期教学资料备份节点（多渠道撞单测试）",
+      "stage": "S3",
+      "customer_name": "济南科技职业学院",
+      "reseller_name": "青岛海润系统工程有限公司",
+      "product_model": "TS-1273AU-RP-8G-CN",
+      "estimated_amount": 132000.0,
+      "industry": "教育",
+      "province": "山东",
+      "city": "济南市",
+      "owner_id": "SALES_EAST_02",
+      "owner_name": "陈雪",
+      "owner_email": "chenxue@weibotong.cn",
+      "owner_wecom_id": "chenxue_wx",
+      "department_code": "EAST",
+      "entered_stage_at": "2026-12-03",
+      "expected_close_date": null,
+      "last_followup_at": "2026-12-23T14:00:00",
+      "followups": [
+        {
+          "id": "FU-005-1",
+          "author_name": "陈雪",
+          "recorded_at": "2026-12-23T14:00:00",
+          "content": "渠道青岛海润主动报备该校机架 NAS 采购，型号 TS-1273AU-RP，申请项目授权函。",
+          "is_system_event": false
+        }
+      ]
+    },
+    {
+      "project_id": "CRM-2026-S3-006",
+      "project_name": "岭南广电 4K 媒资高速剪辑共享存储项目",
+      "stage": "S3",
+      "customer_name": "岭南广播影视传媒集团",
+      "reseller_name": "广州宏业音视频科技有限公司",
+      "product_model": "TVS-AIh1688ATX-32G-CN",
+      "estimated_amount": 295000.0,
+      "industry": "企业",
+      "province": "广东",
+      "city": "广州市",
+      "owner_id": "SALES_SOUTH_01",
+      "owner_name": "何志远",
+      "owner_email": "hezhiyuan@weibotong.cn",
+      "owner_wecom_id": "hezhiyuan_wx",
+      "department_code": "SOUTH",
+      "entered_stage_at": "2026-11-24",
+      "expected_close_date": "2026-12-28",
+      "last_followup_at": "2026-12-01T17:20:00",
+      "followups": [
+        {
+          "id": "FU-006-1",
+          "author_name": "何志远",
+          "recorded_at": "2026-12-01T17:20:00",
+          "content": "客户认可 25GbE 剪辑性能，中间商反馈资金周转略紧，正在谈 60 天账期。",
+          "is_system_event": false
+        }
+      ]
+    },
+    {
+      "project_id": "CRM-2026-S3-007",
+      "project_name": "江城理工大学脉冲实验数据归档 NAS 项目",
+      "stage": "S3",
+      "customer_name": "江城理工大学",
+      "reseller_name": "武汉科创仪器设备有限公司",
+      "product_model": "TS-1655-8G-CN",
+      "estimated_amount": 96000.0,
+      "industry": "教育",
+      "province": "湖北",
+      "city": "武汉市",
+      "owner_id": "SALES_SOUTH_01",
+      "owner_name": "何志远",
+      "owner_email": "hezhiyuan@weibotong.cn",
+      "owner_wecom_id": "hezhiyuan_wx",
+      "department_code": "SOUTH",
+      "entered_stage_at": "2026-11-17",
+      "expected_close_date": null,
+      "last_followup_at": "2026-11-28T10:30:00",
+      "followups": [
+        {
+          "id": "FU-007-1",
+          "author_name": "何志远",
+          "recorded_at": "2026-11-28T10:30:00",
+          "content": "实验室老师确认 TS-1655 配置，准备走设备处合同，预计近期提货。",
+          "is_system_event": false
+        }
+      ]
+    },
+    {
+      "project_id": "CRM-2026-S3-008",
+      "project_name": "蓉城城市建设档案馆数字化备份存储项目",
+      "stage": "S3",
+      "customer_name": "蓉城城市建设档案馆",
+      "reseller_name": "成都天府数智科技有限公司",
+      "product_model": "TS-h1277AXU-RP-R5-16G-CN",
+      "estimated_amount": 210000.0,
+      "industry": "政府",
+      "province": "四川",
+      "city": "成都市",
+      "owner_id": "SALES_SOUTH_01",
+      "owner_name": "何志远",
+      "owner_email": "hezhiyuan@weibotong.cn",
+      "owner_wecom_id": "hezhiyuan_wx",
+      "department_code": "SOUTH",
+      "entered_stage_at": "2026-12-17",
+      "expected_close_date": "2027-01-22",
+      "last_followup_at": "2026-12-28T15:40:00",
+      "followups": [
+        {
+          "id": "FU-008-2",
+          "author_name": "何志远",
+          "recorded_at": "2026-12-28T15:40:00",
+          "content": "首次挂网因有效投标人不足流标，客户计划本月重启竞争性磋商，已提醒代理准备备选资质。",
+          "is_system_event": false
+        }
+      ]
+    },
+    {
+      "project_id": "CRM-2026-S3-009",
+      "project_name": "杭城第一实验中学智慧校园监控与录播存储项目",
+      "stage": "S3",
+      "customer_name": "杭城第一实验中学",
+      "reseller_name": "浙江博远数通科技有限公司",
+      "product_model": "TS-h1887XU-RP-E2336-16G-CN",
+      "estimated_amount": 168000.0,
+      "industry": "教育",
+      "province": "浙江",
+      "city": "杭州市",
+      "owner_id": "SALES_EAST_02",
+      "owner_name": "陈雪",
+      "owner_email": "chenxue@weibotong.cn",
+      "owner_wecom_id": "chenxue_wx",
+      "department_code": "EAST",
+      "entered_stage_at": "2026-12-10",
+      "expected_close_date": "2027-01-14",
+      "last_followup_at": "2026-12-17T11:15:00",
+      "followups": [
+        {
+          "id": "FU-009-1",
+          "author_name": "陈雪",
+          "recorded_at": "2026-12-17T11:15:00",
+          "content": "已完成校方方案汇报，竞争对手群晖与绿联均在低价切入，客户偏重稳定性和 5 年维保。",
+          "is_system_event": false
+        }
+      ]
+    },
+    {
+      "project_id": "CRM-2026-S2-101",
+      "project_name": "滨海医学院附属第一医院生物样本库全闪存科研存储立项",
+      "stage": "S2",
+      "customer_name": "滨海医学院附属第一医院",
+      "reseller_name": "江苏智联医疗科技股份有限公司",
+      "product_model": "TS-h2490FU-7232P-64G-CN",
+      "estimated_amount": 380000.0,
+      "industry": "医疗",
+      "province": "浙江",
+      "city": "宁波市",
+      "owner_id": "SALES_EAST_02",
+      "owner_name": "陈雪",
+      "owner_email": "chenxue@weibotong.cn",
+      "owner_wecom_id": "chenxue_wx",
+      "department_code": "EAST",
+      "entered_stage_at": "2026-12-14",
+      "expected_close_date": null,
+      "last_followup_at": "2026-12-26T09:40:00",
+      "followups": [
+        {
+          "id": "FU-101-1",
+          "author_name": "陈雪",
+          "recorded_at": "2026-12-26T09:40:00",
+          "content": "全闪 NVMe 方案已进入科教处立项评审，预计下月发布采购意向。",
+          "is_system_event": false
+        }
+      ]
+    },
+    {
+      "project_id": "CRM-2026-S2-102",
+      "project_name": "安庆某县融媒体中心轻量素材备份立项（低于5万门槛）",
+      "stage": "S2",
+      "customer_name": "安庆某县融媒体中心",
+      "reseller_name": "上海恒通信息系统集成有限公司",
+      "product_model": "TS-873A-8G-CN",
+      "estimated_amount": 32000.0,
+      "industry": "政府",
+      "province": "安徽",
+      "city": "安庆市",
+      "owner_id": "SALES_EAST_01",
+      "owner_name": "林明",
+      "owner_email": "linming@weibotong.cn",
+      "owner_wecom_id": "linming_wx",
+      "department_code": "EAST",
+      "entered_stage_at": "2026-12-07",
+      "expected_close_date": null,
+      "last_followup_at": "2026-12-14T16:00:00",
+      "followups": []
+    }
+  ]
+}

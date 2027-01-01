@@ -1,0 +1,13 @@
+{
+  "code": 0,
+  "data": [
+    {
+      "order_no": "SO-QSH-20261220-0842",
+      "customer_name": "武汉科创仪器设备有限公司",
+      "end_user_hint": "江城理工大学",
+      "product_model": "TS-1655-8G-CN",
+      "shipped_date": "2026-12-20",
+      "tax_included_amount": 111800.0
+    }
+  ]
+}

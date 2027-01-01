@@ -1,0 +1,110 @@
+{
+  "code": 200,
+  "provider": "jianyu",
+  "data": [
+    {
+      "notice_id": "JY-2026-INTENT-001",
+      "notice_type": "采购意向公开",
+      "title": "华东示范大学 2027 年一季度科研数据共享 NAS 存储系统采购意向公告",
+      "purchaser_name": "华东示范大学",
+      "winner_name": null,
+      "province": "上海",
+      "budget_amount": 220000.0,
+      "publish_date": "2026-12-30",
+      "deadline_date": "2027-02-05",
+      "source_url": "https://cgyx.ccgp.gov.cn/demo/jy-intent-001",
+      "content": "拟采购 12 盘位万兆网络附属存储（NAS）及配套 16TB 企业级硬盘，支持 ZFS 文件系统与科研影像高速共享，预计采购时间 2027 年 2 月。"
+    },
+    {
+      "notice_id": "JY-2026-BID-002",
+      "notice_type": "招标公告",
+      "title": "苏南市第四人民医院医学影像冷归档备份一体机公开招标公告",
+      "purchaser_name": "苏南市第四人民医院",
+      "winner_name": null,
+      "province": "江苏",
+      "budget_amount": 480000.0,
+      "publish_date": "2026-12-28",
+      "deadline_date": "2027-01-04",
+      "source_url": "https://www.ccgp-jiangsu.gov.cn/demo/jy-bid-002",
+      "content": "采购双机热备网络存储与备份一体机，用于医院 PACS 影像归档，要求防勒索不可变快照，欢迎 QNAP/威联通或同等企业级品牌参与。"
+    },
+    {
+      "notice_id": "JY-2026-XC-003",
+      "notice_type": "更正延期",
+      "title": "华北省应急管理信息中心政务档案容灾存储扩容项目更正公告",
+      "purchaser_name": "华北省应急管理信息中心",
+      "winner_name": null,
+      "province": "北京",
+      "budget_amount": 750000.0,
+      "publish_date": "2026-12-31",
+      "deadline_date": "2027-01-07",
+      "source_url": "https://www.ccgp.gov.cn/demo/jy-corr-003",
+      "content": "更正说明：依据国办发〔2025〕34号要求，本项目核心存储节点须满足强信创国产化替代标准，处理器限定鲲鹏或海光，操作系统须适配麒麟/统信及国密算法，报价评审享 20% 价格扣除。"
+    },
+    {
+      "notice_id": "JY-2026-AWARD-004",
+      "notice_type": "中标结果",
+      "title": "杭城第一实验中学智慧校园录播与监控存储采购成交结果公告",
+      "purchaser_name": "杭城第一实验中学",
+      "winner_name": "杭州锐科网络工程有限公司",
+      "province": "浙江",
+      "budget_amount": 162000.0,
+      "publish_date": "2026-12-31",
+      "deadline_date": null,
+      "source_url": "https://zfcg.czt.zj.gov.cn/demo/jy-award-004",
+      "content": "成交供应商：杭州锐科网络工程有限公司；成交品牌型号：群晖 Synology RackStation 机架式 NAS 存储 2 台及硬盘配套，成交金额 16.2 万元。"
+    },
+    {
+      "notice_id": "JY-2026-FAIL-005",
+      "notice_type": "废标公告",
+      "title": "蓉城城市建设档案馆数字化档案备份存储采购流标（废标）公告",
+      "purchaser_name": "蓉城城市建设档案馆",
+      "winner_name": null,
+      "province": "四川",
+      "budget_amount": 215000.0,
+      "publish_date": "2026-12-27",
+      "deadline_date": null,
+      "source_url": "https://www.ccgp-sichuan.gov.cn/demo/jy-fail-005",
+      "content": "因实质性响应招标文件的供应商不足三家，本次网络存储磁盘阵列采购予以废标，后续将择期重新发布竞争性磋商公告。"
+    },
+    {
+      "notice_id": "JY-2026-INTENT-006",
+      "notice_type": "采购意向公开",
+      "title": "滨海医学院附属第一医院生物样本库全闪存科研存储采购意向",
+      "purchaser_name": "滨海医学院附属第一医院",
+      "winner_name": null,
+      "province": "浙江",
+      "budget_amount": 400000.0,
+      "publish_date": "2026-12-29",
+      "deadline_date": "2027-02-15",
+      "source_url": "https://cgyx.ccgp.gov.cn/demo/jy-intent-006",
+      "content": "计划采购全闪 NVMe 网络附属存储及万兆交换机，用于基因组影像数据高频读写与备份。"
+    },
+    {
+      "notice_id": "JY-2026-NOISE-007",
+      "notice_type": "招标公告",
+      "title": "华东示范大学 2027 年度教务软件系统纯软件年维保与物业保洁服务采购",
+      "purchaser_name": "华东示范大学",
+      "winner_name": null,
+      "province": "上海",
+      "budget_amount": 95000.0,
+      "publish_date": "2026-12-30",
+      "deadline_date": "2027-01-15",
+      "source_url": "https://cgyx.ccgp.gov.cn/demo/jy-noise-007",
+      "content": "采购教务软件纯软件年维保及教学楼物业服务，不含硬件设备采购。"
+    },
+    {
+      "notice_id": "JY-2026-BID-008",
+      "notice_type": "招标公告",
+      "title": "济南科技职业学院实训室机架式存储服务器询价采购公告",
+      "purchaser_name": "济南科技职业学院",
+      "winner_name": null,
+      "province": "山东",
+      "budget_amount": 150000.0,
+      "publish_date": "2026-12-30",
+      "deadline_date": "2027-01-06",
+      "source_url": "https://www.ccgp-shandong.gov.cn/demo/jy-bid-008",
+      "content": "询价采购 4 台 12 盘位机架式 NAS 存储服务器（参考型号 TS-1273AU-RP 或同等配置），用于学生实训室数据集中存储。"
+    }
+  ]
+}

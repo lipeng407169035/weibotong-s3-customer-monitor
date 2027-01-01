@@ -1,0 +1,32 @@
+{
+  "status": "success",
+  "provider": "qianlima",
+  "records": [
+    {
+      "id": "QLM-2026-88001",
+      "infoType": "采购意向",
+      "projectName": "华东示范大学科研影像万兆 NAS 阵列采购意向公开",
+      "buyer": "华东示范大学",
+      "winCompany": "",
+      "areaName": "上海",
+      "budgetYuan": 220000,
+      "pubTime": "2026-12-30",
+      "endTime": "2027-02-05",
+      "detailUrl": "https://www.qianlima.com/demo/qlm-88001",
+      "summary": "拟采购 12 盘位万兆 NAS 网络存储及企业级硬盘，用于科研影像存储。"
+    },
+    {
+      "id": "QLM-2026-88002",
+      "infoType": "变更公告",
+      "projectName": "华北省应急管理信息中心政务档案容灾存储扩容更正公告",
+      "buyer": "华北省应急管理信息中心",
+      "winCompany": "",
+      "areaName": "北京",
+      "budgetYuan": 750000,
+      "pubTime": "2026-12-31",
+      "endTime": "2027-01-07",
+      "detailUrl": "https://www.qianlima.com/demo/qlm-88002",
+      "summary": "更正为强信创国产化替代标段，要求鲲鹏或海光处理器及麒麟操作系统、国密算法。"
+    }
+  ]
+}
